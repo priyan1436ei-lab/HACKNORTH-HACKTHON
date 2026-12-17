@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DevMind AEGIS X
 
 ![DevMind AEGIS X. Confirm with Priya, block a redirect to Ravi and verify delivery to Priya.](docs/aegis/firewall.svg)
@@ -182,3 +183,6 @@ For browser checks, install Python Playwright, set `CHROMIUM` to a Chromium exec
 Only the eight synthetic tools listed above are covered. Original Studio terminal and external provider workflows remain outside the demo firewall.
 
 Based on the saved DevMind Studio v2 snapshot of [DevMind Studio](https://github.com/priyan1436ei-lab/DevMind-Studio) under the included [MIT license](LICENSE). See [existing work](EXISTING_WORK.md), [contributions and limits](HACKATHON_CONTRIBUTIONS.md), [Studio instructions](STUDIO-README.md), [one-page summary](AEGIS-Summary.pdf), [tools and AI disclosure](TOOLS-AND-AI.md) and [video transcript](DEMO.txt). The five-minute MP4 is supplied separately.
+=======
+
+>>>>>>> 7ce461c4ce600cf54e5f2d91e0fa6f5bc49661d0
