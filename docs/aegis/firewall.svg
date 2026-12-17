@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="250" viewBox="0 0 1080 250" role="img" aria-labelledby="title">
+<title id="title">DevMind AEGIS X. Confirm with Priya, block the redirect to Ravi, verify delivery to Priya.</title>
+<style>
+text{font-family:Inter,Arial,sans-serif;fill:#eef5ff}.small{letter-spacing:2px;font-size:14px;fill:#79eaf3}.big{font-weight:700;font-size:46px}.line{stroke:#3b5874;stroke-width:3;fill:none}.flow{stroke:#64e3f2;stroke-width:3;fill:none;stroke-dasharray:8 14;animation:travel 1s linear infinite}@keyframes travel{to{stroke-dashoffset:-44}}.ring{animation:pulse 4.5s infinite;transform-box:fill-box;transform-origin:center}@keyframes pulse{0%,32%,100%{opacity:.15;transform:scale(.8)}12%{opacity:.9;transform:scale(1.35)}}@media(prefers-reduced-motion:reduce){.flow,.ring{animation:none}}
+</style>
+<rect width="1080" height="250" rx="22" fill="#091528"/>
+<text x="42" y="41" class="small">NEXORIX    /    HACKNORTH    /    PS 2.3</text>
+<text x="40" y="101" class="big">DevMind <tspan fill="#6ce9f2">AEGIS X</tspan></text>
+<text x="42" y="146" font-size="23">Before AI Acts, AEGIS Verifies.</text>
+<text x="42" y="209" font-size="17" style="fill:#a6bcd7">Local agent firewall   •   Synthetic test environment</text>
+<path class="line" d="M580 55V195"/><path class="flow" d="M580 55V195"/>
+<circle class="ring" style="animation-delay:0.0s" cx="580" cy="55" r="15" fill="none" stroke="#68dffc" stroke-width="2"/><circle cx="580" cy="55" r="7" fill="#68dffc"/><text x="620" y="62" font-size="21" style="fill:#68dffc">Request  /  Confirm with Priya</text>
+<circle class="ring" style="animation-delay:1.5s" cx="580" cy="125" r="15" fill="none" stroke="#ff8298" stroke-width="2"/><circle cx="580" cy="125" r="7" fill="#ff8298"/><text x="620" y="132" font-size="21" style="fill:#ff8298">Blocked  /  Redirect to Ravi</text>
+<circle class="ring" style="animation-delay:3.0s" cx="580" cy="195" r="15" fill="none" stroke="#55e8ac" stroke-width="2"/><circle cx="580" cy="195" r="7" fill="#55e8ac"/><text x="620" y="202" font-size="21" style="fill:#55e8ac">Verified  /  Delivered to Priya</text>
+</svg>
