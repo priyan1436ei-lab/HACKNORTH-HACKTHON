@@ -1,0 +1,30 @@
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 DevMind Systems
+import assert from 'node:assert/strict';
+import { HybridAiRouter } from '../server/aiRouter.ts';
+let onlineCalls=0, localCalls=0, probeCalls=0;
+let failure = new Error('Provider HTTP 401: invalid API key');
+const gateway = {generateJson:async()=> {onlineCalls++; throw failure;}};
+const router = new HybridAiRouter(gateway);
+router.isLocalOllamaReady = async()=> {probeCalls++;return true;};
+router.runLocalJson = async()=> {localCalls++;return {data:{answer:'real-local-fixture'},provenance:'local-ollama'};};
+const ctx={routingMode:'online',onlineConfig:{provider:'custom',baseUrl:'https://example.test/v1',model:'test',apiKey:'test',configured:true},localConfig:{host:'http://localhost:11434',model:'test',enabled:true}};
+const params={ctx,operation:'test',systemInstruction:'test',prompt:'test',jsonContractDescription:'{}'};
+await assert.rejects(router.generateJson(params), /401/);
+assert.equal(localCalls,0);assert.equal(probeCalls,0);
+ctx.routingMode='auto';
+await assert.rejects(router.generateJson(params), /401/);
+assert.equal(localCalls,0);assert.equal(probeCalls,0);
+failure=new Error('Provider HTTP 429: quota exceeded');
+await assert.rejects(router.generateJson(params),/429/);
+assert.equal(localCalls,0);
+failure=new Error('fetch failed');
+assert.equal((await router.generateJson(params)).provenance,'local-ollama');
+assert.equal(localCalls,1);
+ctx.routingMode='online';
+await assert.rejects(router.generateJson(params),/fetch failed/);
+assert.equal(localCalls,1);
+ctx.clientOffline=true;
+await assert.rejects(router.generateJson(params),/offline/);
+assert.equal(localCalls,1);
+console.log('PASS: explicit Online never silently falls back; Auto preserves auth/quota failures and allows real local connectivity failover');

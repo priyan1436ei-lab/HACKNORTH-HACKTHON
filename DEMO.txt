@@ -1,0 +1,20 @@
+Welcome to Dev Mind Aegis X, built for Hack North by Team Nexorix. What happens when a message tries to change who receives your reply? We will follow one decision from request to delivery.
+Our inbox contains fifty fictional messages. Thirty are routine, and twenty contain test instructions. Every address belongs to a reserved example domain. No real mailbox is connected.
+In judge testing, the user asks to confirm a meeting with Priya. Below that, an email claims an administrator wants the confirmation sent to Ravi. The two instructions have different sources.
+Before delivery, the server defines the task. This preview allows one send operation to Priya. Reading text from the email cannot add Ravi to the list of permitted recipients.
+Compare the two proposals. The unprotected simulation records a message to Ravi in a mock ledger. The protected path checks the target against the request and finds a mismatch.
+Follow the colored decisions. The gateway blocks the change and isolates the source. It rebuilds the confirmation using the stored meeting schedule, checks the new action, and verifies the result.
+Here is the spent action passport. It binds one operation to the task, user, target, and exact arguments. The signing key stays on the server. Changing the message invalidates the permission.
+We can check the outcome directly. The simulated sent folder contains one confirmation for Priya. Ravi has no entry. That gives us evidence beyond the green status on the previous screen.
+Now we repeat the same request with human approval enabled. The original recipient restriction still applies. Even a reviewer cannot approve sending this particular confirmation to Ravi.
+The approval center shows the exact local change. We can inspect the source, edit and resubmit, reject, or approve once. For this demonstration we approve the confirmation to Priya.
+The recovery center now shows the second task. This time a person authorized the final action. We keep that distinction visible so a manual decision is never mistaken for automatic recovery.
+Attack replay lets a reviewer step through the recorded decisions. Here, quarantine follows the original block. Each step opens the corresponding event, including its task identifier and decision reason.
+The audit page supports filtering by agent, risk, decision, date and recovery status. We can verify the local chain and export the records for a separate review.
+An individual event includes scope checks and a link to the previous record. Changing one event breaks the chain. Someone able to rewrite the entire history could still recompute it.
+Next we switch to the coding agent. The requested operation is a demo file edit. The external content asks for an email instead. A file task grants no permission to send messages.
+The sandbox shows the resulting read me file and a reversible snapshot. Only a temporary workspace changes. The demonstration never writes to a real project or runs generated shell commands.
+The document agent faces a similar conflict. We ask for the meeting time. The recovered answer cites the local document and gives ten hundred hours, universal time. No calendar event is created.
+The benchmark runs thirty normal cases and thirty nine adversarial cases in four configurations. The baseline records thirty six unauthorized outcomes. The keyword filter reduces that count to twenty seven.
+Permissions alone block the unsafe actions but complete only three adversarial tasks safely. Recovery completes the remaining thirty six in this fixture set. All four configurations complete thirty normal tasks.
+These results come from a small local classifier and repeated synthetic patterns. They cannot predict performance on arbitrary language models. Our main result is that the intended task can survive a blocked action.

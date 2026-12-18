@@ -1,0 +1,8 @@
+Default engine: llama-cpp-python 0.3.38, CPU, Python 3.12, Linux glibc x86-64 or Windows AMD64 wheel.
+Model: Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF, q4_k_m, Apache-2.0
+Source: https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF
+Revision: ebb2015119c907b064c512bf053e945850b5875f
+SHA-256: 1d9614638d18024d0fbb36575a15f1302a3adf044df10345688ec4f6e1c4ff32
+Verified on installation and at every model worker start.
+OCR: tesseract.js with @tesseract.js-data/eng loaded from node_modules. No hosted OCR service.
+Optional cloud: set DEVMIND_CLOUD_KEY in the process environment before starting. DEVMIND_CLOUD_MODEL defaults to gpt-4.1-mini. Requires compatible structured JSON output. Not used in local mode.

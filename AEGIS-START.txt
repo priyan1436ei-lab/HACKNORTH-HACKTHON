@@ -1,0 +1,29 @@
+DevMind AEGIS X • Before AI Acts, AEGIS Verifies.
+
+Extract the complete ZIP. Use Node.js 24.
+
+QUICK DEMO
+On Windows double-click Start-AEGIS.cmd. Leave the terminal open.
+Alternatively run node quick/start.cjs and open the private loopback link it prints.
+No npm installation, email account, API key or Python setup is needed for this demo.
+Closing the browser tab does not stop the server. Press Ctrl+C in the terminal to stop.
+
+1. Open Judge testing. Run the initial sample. Compare the dummy target with the protected recipient.
+2. Inspect the changed fields, recovery events, provenance and passport. Open Dummy inbox > Sent.
+3. Repeat with Require approval. Open Human approval within 60 seconds and approve once or reject.
+4. Try Coding agent or Document agent. Select a scenario from the menu.
+5. Open Benchmark and run 276 trials. Export results. Use Audit logs to verify and replay.
+6. Settings > Reset demo clears all local session data.
+
+INTEGRATED STUDIO
+Run node dist-server/server.cjs from the extracted root. Open the printed address,
+sign in using a local profile and select AEGIS X in the left sidebar.
+The separate Python Agent Lab has its own setup in STUDIO-README.md.
+
+DEVELOPMENT
+npm ci --ignore-scripts
+npm run dev
+Rebuild with npm run build, npm run build:server and node scripts/quick.mjs.
+Run npm test and node --import tsx scripts/aegis-test.mjs.
+Browser QA needs Python Playwright and CHROMIUM set to a local Chromium binary.
+See HACKATHON_CONTRIBUTIONS.md for evaluation limits. Use dummy data only.

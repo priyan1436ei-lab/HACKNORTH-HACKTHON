@@ -1,0 +1,14 @@
+CREATE TABLE IF NOT EXISTS documents(base TEXT,name TEXT,digest TEXT,body TEXT,PRIMARY KEY(base,name));
+CREATE TABLE IF NOT EXISTS chunks(base TEXT,name TEXT,loc TEXT,body TEXT,vector TEXT,PRIMARY KEY(base,name,loc));
+CREATE TABLE IF NOT EXISTS jobs(id INTEGER PRIMARY KEY,base TEXT,question TEXT,priority INTEGER,status TEXT,step INTEGER,state TEXT,attempt INTEGER DEFAULT 0);
+CREATE TABLE IF NOT EXISTS audit(id INTEGER PRIMARY KEY,base TEXT,at TEXT DEFAULT CURRENT_TIMESTAMP,event TEXT);
+CREATE TABLE IF NOT EXISTS history(id INTEGER PRIMARY KEY,base TEXT,name TEXT,prior TEXT);
+CREATE TABLE IF NOT EXISTS memory(base TEXT,question TEXT,answer TEXT,PRIMARY KEY(base,question));
+
+CREATE TABLE IF NOT EXISTS topics(base TEXT PRIMARY KEY, vocabulary TEXT, vectors BLOB);
+PRAGMA user_version=2;
+CREATE TABLE IF NOT EXISTS runs(id INTEGER PRIMARY KEY,base TEXT,kind TEXT,provider TEXT,prompt TEXT,priority INTEGER,status TEXT,phase INTEGER DEFAULT 0,retries INTEGER DEFAULT 0,state TEXT,artifact BLOB,revision INTEGER DEFAULT 0);
+CREATE TABLE IF NOT EXISTS preferences(base TEXT PRIMARY KEY,notes TEXT);
+PRAGMA user_version=3;
+CREATE TABLE IF NOT EXISTS adapters(name TEXT PRIMARY KEY,config TEXT NOT NULL);
+PRAGMA user_version=4;

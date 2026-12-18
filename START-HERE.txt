@@ -1,0 +1,15 @@
+DevMind Studio v2 • Windows browser edition
+1. Install Python 3.12 x64 (include py launcher) and Node.js 24 x64 with npm.
+2. Extract the entire ZIP to a writable folder, for example C:\DevMind.
+3. Run Install.cmd once. Keep the internet connected during setup. The CPU model is about 491 MB.
+4. Run Start-Agent-Lab.cmd. Keep its window open.
+5. Visit http://127.0.0.1:3000 and create a local profile. Choose Agent Lab, then Autopilot.
+   Direct access to Agent Lab is also available at http://127.0.0.1:7319/
+6. Select Build a record app. Paste the following into Task brief and click Start run.
+
+Build a library book tracker. Fields: Title, Author, Year
+
+7. Wait for built, click Download app ZIP, extract it and run python app.py from its folder.
+   Open http://127.0.0.1:8088. Records stay in that app's own records.sqlite database.
+
+This is a local browser application. There is no Windows EXE. The Windows scripts are provided for convenience and were not run on Windows. Read README.md before using private data.

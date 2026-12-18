@@ -1,0 +1,53 @@
+{
+  "description": "Demonstration inputs only, not real provider events or telemetry. Paste an errorLog into Debugging Center.",
+  "scenarios": [
+    {
+      "name": "Invalid key",
+      "errorLog": "Provider HTTP 401: Incorrect API key"
+    },
+    {
+      "name": "Permission",
+      "errorLog": "Provider HTTP 403: model access denied"
+    },
+    {
+      "name": "Unknown model",
+      "errorLog": "Provider HTTP 404: model not found"
+    },
+    {
+      "name": "Rate limit",
+      "errorLog": "Provider HTTP 429: rate limit exceeded"
+    },
+    {
+      "name": "Quota",
+      "errorLog": "Provider HTTP 402: insufficient credits"
+    },
+    {
+      "name": "Timeout",
+      "errorLog": "LLM API request timed out after 90 seconds"
+    },
+    {
+      "name": "Connection",
+      "errorLog": "TypeError: fetch failed"
+    },
+    {
+      "name": "JSON",
+      "errorLog": "SyntaxError: Unexpected token in JSON"
+    },
+    {
+      "name": "Streaming",
+      "errorLog": "Provider stream interrupted before the completion event"
+    },
+    {
+      "name": "CORS",
+      "errorLog": "Access blocked by CORS policy"
+    },
+    {
+      "name": "TLS",
+      "errorLog": "certificate has expired"
+    },
+    {
+      "name": "Database",
+      "errorLog": "SQLITE_BUSY: database is locked"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+ "Engineering":{"concepts":["login authentication signin auth credentials","failure error crash exception bug broken","latency performance slow speed","storage database persistence sqlite db","install setup installation dependencies","deploy release deployment production","cache caching cached","port listener listen","retry retries attempts","timeout deadline duration","security secure permissions authorization"],"tools":["evidence","json-check","python-check"],"minimum":0.14},
+ "General":{"concepts":["cost price payment expense","due deadline delivery","staff team employees","rule policy requirement"],"tools":["evidence"],"minimum":0.18}
+}

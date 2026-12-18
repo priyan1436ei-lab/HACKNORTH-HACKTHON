@@ -1,0 +1,15 @@
+node_modules/
+dist/
+dist-electron/
+data/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+.venv/
+*.sqlite*
+__pycache__/
+*.gguf
+*.download

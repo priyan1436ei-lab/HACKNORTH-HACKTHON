@@ -1,0 +1,18 @@
+PASS installation
+lint
+PASS lint
+build
+PASS build
+build-server
+PASS build-server
+test
+PASS test
+test-regression
+PASS test-regression
+lab
+PASS lab
+pilot
+PASS pilot
+browser
+PASS browser
+PASS clean service shutdown

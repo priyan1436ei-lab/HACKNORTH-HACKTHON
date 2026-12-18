@@ -1,0 +1,10 @@
+pypdf==6.21.4
+python-docx==1.2.0
+lxml==6.1.1
+typing_extensions==4.16.0
+numpy==2.3.5
+diskcache==5.6.4
+Jinja2==3.1.6
+MarkupSafe==3.0.4
+llama-cpp-python @ https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.38/llama_cpp_python-0.3.38-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl#sha256=9a27213ff2b65614f3a25d87cf1721829588ed475650e84ded16a8dedb033426 ; sys_platform == "linux"
+llama-cpp-python @ https://github.com/abetlen/llama-cpp-python/releases/download/v0.3.38/llama_cpp_python-0.3.38-py3-none-win_amd64.whl#sha256=8c6a06b7128cd9dff06e9c3d918e6a7a7f95b39554a1bec12e84537df9a4bdf4 ; sys_platform == "win32"
